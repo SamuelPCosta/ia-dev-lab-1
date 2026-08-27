@@ -1,0 +1,3 @@
+# Ignora qualquer pasta __pycache__ em qualquer nível do projeto
+**/__pycache__/
+*.py[cod]
