@@ -12,8 +12,8 @@
 
 **Purpose**: Inicialização e configuração de ambiente e ferramentas de execução.
 
-- [ ] T001 Configurar ambiente de execução e `PYTHONPATH` nos arquivos `pytest.ini` e `.env`
-- [ ] T002 [P] Configurar workspace e paths do Python em `.vscode/settings.json`
+- [X] T001 Configurar ambiente de execução e `PYTHONPATH` nos arquivos `pytest.ini` e `.env`
+- [X] T002 [P] Configurar workspace e paths do Python em `.vscode/settings.json`
 
 ---
 
@@ -21,9 +21,9 @@
 
 **Purpose**: Estruturas de dados base e modelos compartilhados por todas as user stories.
 
-- [ ] T003 [P] Criar modelos de dados `BatchItem`, `BatchResultItem`, `BatchReport` e `CryptoQuote` em `src/models.py`
-- [ ] T004 Atualizar motor base de conversão de moedas com suporte a taxas e validação de divisão por zero em `src/conversor_moeda.py`
-- [ ] T005 [P] Criar testes unitários do conversor base em `tests/test_conversor_moeda.py`
+- [X] T003 [P] Criar modelos de dados `BatchItem`, `BatchResultItem`, `BatchReport` e `CryptoQuote` em `src/models.py`
+- [X] T004 Atualizar motor base de conversão de moedas com suporte a taxas e validação de divisão por zero em `src/conversor_moeda.py`
+- [X] T005 [P] Criar testes unitários do conversor base em `tests/test_conversor_moeda.py`
 
 ---
 
@@ -35,10 +35,10 @@
 
 ### Implementation for User Story 1
 
-- [ ] T006 [P] [US1] Implementar leitores e validadores de arquivos CSV e JSON em `src/batch_processor.py`
-- [ ] T007 [US1] Implementar motor de processamento iterativo com isolamento de falhas por linha em `src/batch_processor.py`
-- [ ] T008 [P] [US1] Implementar gerador e exportador de relatório textual consolidado (com 8 casas para criptos) em `src/report_generator.py`
-- [ ] T009 [P] [US1] Criar testes unitários para o processador de lote e relatórios em `tests/test_batch_processor.py`
+- [X] T006 [P] [US1] Implementar leitores e validadores de arquivos CSV e JSON em `src/batch_processor.py`
+- [X] T007 [US1] Implementar motor de processamento iterativo com isolamento de falhas por linha em `src/batch_processor.py`
+- [X] T008 [P] [US1] Implementar gerador e exportador de relatório textual consolidado (com 8 casas para criptos) em `src/report_generator.py`
+- [X] T009 [P] [US1] Criar testes unitários para o processador de lote e relatórios em `tests/test_batch_processor.py`
 
 ---
 
@@ -50,11 +50,11 @@
 
 ### Implementation for User Story 2
 
-- [ ] T010 [P] [US2] Implementar cliente de API primária com timeout configurável em `src/crypto_service.py`
-- [ ] T011 [P] [US2] Implementar cliente de API secundária como fonte de contingência em `src/crypto_service.py`
-- [ ] T012 [US2] Implementar gerenciador de fallback com tratamento de erros de conexão, timeouts e status HTTP em `src/crypto_service.py`
-- [ ] T013 [US2] Integrar `CryptoService` ao fluxo de `obter_taxa_conversao` em `src/conversor_moeda.py`
-- [ ] T014 [P] [US2] Criar testes unitários para resiliência e fallback de criptomoedas em `tests/test_crypto_service.py`
+- [X] T010 [P] [US2] Implementar cliente de API primária com timeout configurável em `src/crypto_service.py`
+- [X] T011 [P] [US2] Implementar cliente de API secundária como fonte de contingência em `src/crypto_service.py`
+- [X] T012 [US2] Implementar gerenciador de fallback com tratamento de erros de conexão, timeouts e status HTTP em `src/crypto_service.py`
+- [X] T013 [US2] Integrar `CryptoService` ao fluxo de `obter_taxa_conversao` em `src/conversor_moeda.py`
+- [X] T014 [P] [US2] Criar testes unitários para resiliência e fallback de criptomoedas em `tests/test_crypto_service.py`
 
 ---
 
@@ -62,11 +62,11 @@
 
 **Purpose**: Interface do usuário, testes de integração de ponta a ponta e validação global.
 
-- [ ] T015 Atualizar menu principal e fluxo interativo de lote/cripto em `src/main.py`
-- [ ] T016 Criar ponto de entrada raiz em `main.py`
-- [ ] T017 [P] Criar testes unitários da interface CLI em `tests/test_main.py`
-- [ ] T018 [P] Criar testes de aceitação ponta a ponta para os Critérios 1, 2 e 3 em `tests/test_acceptance.py`
-- [ ] T019 Executar suíte completa do `pytest` e validar conformidade com as regras do `AGENTS.md`
+- [X] T015 Atualizar menu principal e fluxo interativo de lote/cripto em `src/main.py`
+- [X] T016 Criar ponto de entrada raiz em `main.py`
+- [X] T017 [P] Criar testes unitários da interface CLI em `tests/test_main.py`
+- [X] T018 [P] Criar testes de aceitação ponta a ponta para os Critérios 1, 2 e 3 em `tests/test_acceptance.py`
+- [X] T019 Executar suíte completa do `pytest` e validar conformidade com as regras do `AGENTS.md`
 
 ---
 
